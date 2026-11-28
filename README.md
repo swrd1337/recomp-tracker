@@ -75,6 +75,10 @@ python3 -m http.server
 
 The site is hosted on GitHub Pages from the `master` branch. Pushing to `master` updates it within a minute. If you fork it to a different URL, update the address in the `<head>` meta tags of `index.html`.
 
+## License
+
+[MIT](LICENSE): free to use, modify and share.
+
 ## Disclaimer
 
 This site only links to third-party projects; it hosts no game files. Recomps require your own legally obtained copy of the game. All game titles and trademarks belong to their respective owners.
