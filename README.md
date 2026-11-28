@@ -81,4 +81,4 @@ The site is hosted on GitHub Pages from the `master` branch. Pushing to `master`
 
 ## Disclaimer
 
-This site only links to third-party projects; it hosts no game files. Recomps require your own legally obtained copy of the game. All game titles and trademarks belong to their respective owners.
+This site only links to third-party projects; it hosts no game files. Recomps require your own legally obtained copy of the game. Not affiliated with Nintendo, Sony, Microsoft or any game publisher; all game titles and trademarks belong to their respective owners.
